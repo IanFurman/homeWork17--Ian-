@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Домашнее задание 17</title>
+</head>
+<body>
+ 
+    <script>
+
+// Задача 1
+const num1 = parseInt(prompt("Введите число от 1 до 10"));
+if (num1 >= 1 && num1 <= 10) {
+  console.log("Задача 1" + num1);
+  for (let i = 1; i <= num1; i++) {
+    console.log(i);
+  }
+} else {
+  console.log("Ошибка: Введите число от 1 до 10");
+}
+
+console.log("");
+
+// Задача 2 
+console.log("Задача 2");
+let i = 0;
+while (i <= 10) {
+  if (i % 2 !== 0) {
+    console.log(i);
+  }
+  i++;
+}
+
+console.log("");
+
+// Задача 3 
+console.log("Задача 3");
+for (let j = 0; j <= 10; j++) {
+  if (j % 2 === 0) {
+    console.log(j);
+  }
+}
+
+console.log("");
+
+// Задача 4 
+const num4 = parseInt(prompt("Введите число от 1 до 10"));
+if (num4 >= 1 && num4 <= 10) {
+  console.log("Задача 4");
+  for (let k = num4; k >= 1; k--) {
+    console.log(k + "² = " + (k * k));
+  }
+} else {
+  console.log("Ошибка: Введите число от 1 до 10");
+}
+
+console.log("");
+
+// Задача 5 
+console.log("Задача 5");
+for (let l = 1; l <= 20; l++) {
+  if (l % 3 === 0) {
+    console.log(l);
+  }
+}
+
+console.log("");
+
+// Задача 1 ПРОДВИНУТЫЙ уровень
+console.log("Задача 1 ПРОДВИНУТЫЙ уровень");
+for (let m = 1; m <= 6; m++) {
+  let line = "";
+  for (let n = 1; n <= m; n++) {
+    line += "#";
+  }
+  console.log(line);
+}
+    </script>
+</body>
+</html>
